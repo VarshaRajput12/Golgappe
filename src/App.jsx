@@ -9,7 +9,7 @@ function App() {
         animate={{ opacity: 1, y: 0 }}     // animate to
         transition={{ duration: 0.8 }}     // animation speed
       >
-        Hello Framer Motion 🎉
+        Hello Framer Motion 🤭
       </motion.h1>
     </div>
   );
